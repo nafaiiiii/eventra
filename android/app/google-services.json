@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345117636536",
+    "project_id": "eventra-11c2a",
+    "storage_bucket": "eventra-11c2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345117636536:android:eb97145116ebfe7031414d",
+        "android_client_info": {
+          "package_name": "com.example.eventra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXPMdfLdqbJPqnUYCg89ivoIf7lTYl3xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
